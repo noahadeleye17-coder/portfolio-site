@@ -353,7 +353,7 @@ export const TerminalModal: React.FC<TerminalModalProps> = ({
           <button
             id="terminal-submit-btn"
             onClick={() => handleCommand(inputVal)}
-            className="p-1.5 rounded-lg bg-gold-600 hover:bg-gold-500 text-white transition-colors"
+            className="p-1.5 rounded-lg bg-gold-400 hover:bg-gold-300 text-sand-950 transition-colors"
             title="Execute"
           >
             <CornerDownLeft className="w-3.5 h-3.5" />

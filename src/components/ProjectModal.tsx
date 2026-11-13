@@ -171,7 +171,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                 href={project.liveUrl}
                 target="_blank"
                 rel="noreferrer noopener"
-                className="inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold rounded-xl bg-gold-600 hover:bg-gold-700 text-white transition-colors"
+                className="inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold rounded-xl bg-gold-400 hover:bg-gold-300 text-sand-950 transition-colors"
               >
                 <ExternalLink className="w-4 h-4" />
                 <span>Live Site</span>

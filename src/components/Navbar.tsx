@@ -65,7 +65,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       <div className="mx-auto px-3 sm:px-4 lg:px-5">
         <div className="flex items-center justify-between">
           <a href="#hero" onClick={() => handleNavClick('#hero')} className="group flex items-center gap-2.5 text-lg font-bold tracking-tight sm:text-xl">
-            <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-gold-600 shadow-xs transition-transform group-hover:scale-105">
+            <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-gold-700 shadow-xs transition-transform group-hover:scale-105">
               <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="white" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M7 6 L13 12 L7 18" />
                 <rect x="15" y="15" width="6.5" height="2" rx="1" fill="white" stroke="none" />
@@ -89,7 +89,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <button type="button" onClick={onOpenCommandPalette} aria-label="Search portfolio" className="icon-control" title="Search (Cmd+K)"><Command className="h-4 w-4" /></button>
             <button type="button" onClick={onOpenTerminal} aria-label="Open terminal" className="icon-control" title="Open terminal"><Terminal className="h-4 w-4 text-emerald-600 dark:text-emerald-400" /></button>
             <button type="button" onClick={onToggleTheme} aria-label="Toggle theme" className="icon-control" title={isDark ? 'Light mode' : 'Dark mode'}>{isDark ? <Sun className="h-4 w-4 text-gold-300" /> : <Moon className="h-4 w-4" />}</button>
-            <button type="button" onClick={onOpenResume} className="inline-flex items-center gap-1.5 rounded-xl bg-gold-600 px-3.5 py-2 text-sm font-semibold text-white shadow-2xs transition-colors hover:bg-gold-700"><FileText className="h-3.5 w-3.5" />CV</button>
+            <button type="button" onClick={onOpenResume} className="inline-flex items-center gap-1.5 rounded-xl bg-gold-400 px-3.5 py-2 text-sm font-semibold text-sand-950 shadow-2xs transition-colors hover:bg-gold-300"><FileText className="h-3.5 w-3.5" />CV</button>
           </div>
 
           <button id="mobile-menu-toggle-btn" type="button" onClick={() => setMobileMenuOpen(true)} aria-label="Open menu" className="menu-trigger lg:hidden">
@@ -117,7 +117,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               <button type="button" onClick={() => { setMobileMenuOpen(false); onOpenCommandPalette(); }} className="icon-control flex-1 justify-center"><Command className="h-4 w-4" /><span className="text-xs">Search</span></button>
               <button type="button" onClick={onToggleTheme} aria-label="Toggle theme" className="icon-control">{isDark ? <Sun className="h-4 w-4 text-gold-300" /> : <Moon className="h-4 w-4" />}</button>
             </div>
-            <button type="button" onClick={() => { setMobileMenuOpen(false); onOpenResume(); }} className="flex w-full items-center justify-center gap-2 rounded-xl bg-gold-600 px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-gold-700"><FileText className="h-4 w-4" />View CV</button>
+            <button type="button" onClick={() => { setMobileMenuOpen(false); onOpenResume(); }} className="flex w-full items-center justify-center gap-2 rounded-xl bg-gold-400 px-4 py-3 text-sm font-semibold text-sand-950 transition-colors hover:bg-gold-300"><FileText className="h-4 w-4" />View CV</button>
           </div>
         </aside>
       </div>

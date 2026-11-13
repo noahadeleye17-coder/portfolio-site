@@ -75,7 +75,7 @@ export const Contact: React.FC<ContactProps> = ({ profile }) => {
               <button
                 id="contact-copy-email-btn"
                 onClick={handleCopyEmail}
-                className="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gold-600 hover:bg-gold-700 text-white text-xs font-semibold transition-colors"
+                className="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gold-400 hover:bg-gold-300 text-sand-950 text-xs font-semibold transition-colors"
               >
                 {copiedEmail ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
                 <span>{copiedEmail ? 'Copied' : 'Copy'}</span>

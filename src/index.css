@@ -9,31 +9,32 @@
    gold-* : brand accent, light → dark
    rust-* : error / terminal-close accents
 --------------------------------------------------------------------------- */
+/* Palette: "Midnight Amber" — cool stone neutrals with a single amber accent. */
 @theme {
-  --color-sand-50: #FFF9EE;
-  --color-sand-100: #F7F2E9;
-  --color-sand-200: #EFE6D5;
-  --color-sand-300: #E4DBCB;
-  --color-sand-400: #D3C6AF;
-  --color-sand-500: #B9A98C;
-  --color-sand-600: #9C8A6E;
-  --color-sand-700: #7A6B58;
-  --color-sand-800: #5C4B3A;
-  --color-sand-850: #4A3C31;
-  --color-sand-900: #3A2F26;
-  --color-sand-950: #2A211C;
+  --color-sand-50: #FCFBF9;
+  --color-sand-100: #F6F5F2;
+  --color-sand-200: #ECEAE3;
+  --color-sand-300: #E2E0D8;
+  --color-sand-400: #CBC8BB;
+  --color-sand-500: #A5A193;
+  --color-sand-600: #83806F;
+  --color-sand-700: #67655B;
+  --color-sand-800: #4A4840;
+  --color-sand-850: #37332A;
+  --color-sand-900: #23211B;
+  --color-sand-950: #171511;
 
-  --color-gold-50: #F6E9C4;
-  --color-gold-100: #F0DDA0;
-  --color-gold-200: #E8C765;
-  --color-gold-300: #DFB94A;
-  --color-gold-400: #D9A62E;
-  --color-gold-500: #CC9A24;
-  --color-gold-600: #B9861F;
-  --color-gold-700: #A2731A;
-  --color-gold-800: #8A6015;
-  --color-gold-900: #6E4C11;
-  --color-gold-950: #3D2F12;
+  --color-gold-50: #FBF0DA;
+  --color-gold-100: #F8E3B8;
+  --color-gold-200: #F5D28A;
+  --color-gold-300: #F5B942;
+  --color-gold-400: #F0A114;
+  --color-gold-500: #DD8F0E;
+  --color-gold-600: #B06C08;
+  --color-gold-700: #9A5B07;
+  --color-gold-800: #7D4A06;
+  --color-gold-900: #5F3804;
+  --color-gold-950: #2E2309;
 
   --color-rust-500: #C1613F;
   --color-rust-600: #A8432F;
@@ -44,8 +45,8 @@
   .bg-grid-pattern {
     background-size: 32px 32px;
     background-image:
-      linear-gradient(to right, rgba(185, 169, 140, 0.08) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(185, 169, 140, 0.08) 1px, transparent 1px);
+      linear-gradient(to right, rgba(165, 161, 147, 0.10) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(165, 161, 147, 0.10) 1px, transparent 1px);
   }
 
   .dark .bg-grid-pattern {
@@ -160,7 +161,7 @@ body {
 }
 
 ::selection {
-  background: rgba(204, 154, 36, 0.25);
+  background: rgba(240, 161, 20, 0.28);
 }
 
 @keyframes reveal-up {
@@ -249,7 +250,7 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(185, 169, 140, 0.3);
+  background: rgba(165, 161, 147, 0.35);
   border-radius: 4px;
 }
 
@@ -258,7 +259,7 @@ body {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(185, 169, 140, 0.5);
+  background: rgba(165, 161, 147, 0.55);
 }
 
 .dark ::-webkit-scrollbar-thumb:hover {

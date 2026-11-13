@@ -29,7 +29,7 @@ export const Skills: React.FC<SkillsProps> = ({ categories, projects = [], onSel
 
   return (
     <section id="skills" className="relative overflow-hidden border-y border-sand-300/60 bg-sand-200/60 py-16 dark:border-sand-850/60 dark:bg-sand-900/40 sm:py-20">
-      <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(circle_at_15%_10%,rgba(204,154,36,0.13),transparent_24rem),radial-gradient(circle_at_85%_90%,rgba(204,154,36,0.07),transparent_22rem)]" />
+      <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(circle_at_15%_10%,rgba(240,161,20,0.13),transparent_24rem),radial-gradient(circle_at_85%_90%,rgba(240,161,20,0.07),transparent_22rem)]" />
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mb-9 flex flex-col items-start justify-between gap-3 sm:mb-11 sm:flex-row sm:items-end">
           <div>
