@@ -2,35 +2,57 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* ---------------------------------------------------------------------------
+   Design tokens. The whole site reads from these — change the palette here
+   and everything (including the component classes below) follows.
+   sand-* : warm neutrals, light → dark
+   gold-* : brand accent, light → dark
+   rust-* : error / terminal-close accents
+--------------------------------------------------------------------------- */
+@theme {
+  --color-sand-50: #FFF9EE;
+  --color-sand-100: #F7F2E9;
+  --color-sand-200: #EFE6D5;
+  --color-sand-300: #E4DBCB;
+  --color-sand-400: #D3C6AF;
+  --color-sand-500: #B9A98C;
+  --color-sand-600: #9C8A6E;
+  --color-sand-700: #7A6B58;
+  --color-sand-800: #5C4B3A;
+  --color-sand-850: #4A3C31;
+  --color-sand-900: #3A2F26;
+  --color-sand-950: #2A211C;
+
+  --color-gold-50: #F6E9C4;
+  --color-gold-100: #F0DDA0;
+  --color-gold-200: #E8C765;
+  --color-gold-300: #DFB94A;
+  --color-gold-400: #D9A62E;
+  --color-gold-500: #CC9A24;
+  --color-gold-600: #B9861F;
+  --color-gold-700: #A2731A;
+  --color-gold-800: #8A6015;
+  --color-gold-900: #6E4C11;
+  --color-gold-950: #3D2F12;
+
+  --color-rust-500: #C1613F;
+  --color-rust-600: #A8432F;
+  --color-rust-700: #8F3623;
+}
+
 @layer utilities {
-  /* Subtle modern grid patterns */
   .bg-grid-pattern {
     background-size: 32px 32px;
-    background-image: 
+    background-image:
       linear-gradient(to right, rgba(185, 169, 140, 0.08) 1px, transparent 1px),
       linear-gradient(to bottom, rgba(185, 169, 140, 0.08) 1px, transparent 1px);
   }
 
   .dark .bg-grid-pattern {
     background-size: 32px 32px;
-    background-image: 
+    background-image:
       linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
       linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-  }
-
-  .bg-dot-pattern {
-    background-size: 24px 24px;
-    background-image: radial-gradient(rgba(185, 169, 140, 0.2) 1px, transparent 1px);
-  }
-
-  .dark .bg-dot-pattern {
-    background-size: 24px 24px;
-    background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
-  }
-
-  .glass-card {
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
   }
 
   .reveal-card {
@@ -71,29 +93,29 @@
     align-items: center;
     gap: 0.5rem;
     justify-content: center;
-    border: 1px solid #E4DBCB;
+    border: 1px solid var(--color-sand-300);
     border-radius: 0.75rem;
-    background: rgba(239, 230, 213, 0.9);
-    color: #5C4B3A;
+    background: color-mix(in srgb, var(--color-sand-200) 90%, transparent);
+    color: var(--color-sand-800);
     padding: 0.5rem;
     transition: background-color 150ms ease, color 150ms ease, transform 150ms ease;
   }
 
   .icon-control:hover {
-    background: #E4DBCB;
-    color: #B9861F;
+    background: var(--color-sand-300);
+    color: var(--color-gold-600);
     transform: translateY(-1px);
   }
 
   .dark .icon-control {
-    border-color: #4A3C31;
-    background: rgba(58, 47, 38, 0.9);
-    color: #D3C6AF;
+    border-color: var(--color-sand-850);
+    background: color-mix(in srgb, var(--color-sand-900) 90%, transparent);
+    color: var(--color-sand-400);
   }
 
   .dark .icon-control:hover {
-    background: #4A3C31;
-    color: #D9A62E;
+    background: var(--color-sand-850);
+    color: var(--color-gold-400);
   }
 
   .menu-trigger {
@@ -102,16 +124,16 @@
     justify-content: center;
     width: 2.75rem;
     height: 2.75rem;
-    border: 1px solid #E4DBCB;
+    border: 1px solid var(--color-sand-300);
     border-radius: 9999px;
     background: rgba(255, 255, 255, 0.86);
-    color: #5C4B3A;
+    color: var(--color-sand-800);
     box-shadow: 0 4px 12px rgba(58, 47, 38, 0.08);
     transition: transform 180ms ease, background-color 180ms ease;
   }
 
-  .menu-trigger:hover { transform: scale(1.06); background: #F6E9C4; }
-  .dark .menu-trigger { border-color: #4A3C31; background: #3A2F26; color: #E4DBCB; }
+  .menu-trigger:hover { transform: scale(1.06); background: var(--color-gold-50); }
+  .dark .menu-trigger { border-color: var(--color-sand-850); background: var(--color-sand-900); color: var(--color-sand-300); }
 
   .project-action {
     display: inline-flex;
@@ -120,13 +142,13 @@
     width: 2rem;
     height: 2rem;
     border-radius: 0.625rem;
-    color: #9C8A6E;
+    color: var(--color-sand-600);
     transition: background-color 150ms ease, color 150ms ease, transform 150ms ease;
   }
 
-  .project-action:hover { background: #EFE6D5; color: #3A2F26; transform: translateY(-1px); }
-  .dark .project-action { color: #B9A98C; }
-  .dark .project-action:hover { background: #4A3C31; color: #FFF; }
+  .project-action:hover { background: var(--color-sand-200); color: var(--color-sand-900); transform: translateY(-1px); }
+  .dark .project-action { color: var(--color-sand-500); }
+  .dark .project-action:hover { background: var(--color-sand-850); color: #FFF; }
 }
 
 html {
@@ -173,6 +195,46 @@ body {
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print: only the resume. The resume modal mounts only while open, so when
+   printing from it we hide everything else and let the resume flow naturally. */
+@media print {
+  body {
+    background: #fff !important;
+  }
+
+  #portfolio-app-root > *:not(#resume-preview-modal) {
+    display: none !important;
+  }
+
+  #resume-preview-modal {
+    position: static !important;
+    inset: auto !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: #fff !important;
+    backdrop-filter: none !important;
+    display: block !important;
+  }
+
+  #resume-preview-modal .resume-shell {
+    max-width: 100% !important;
+    margin: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  #resume-print-controls {
+    display: none !important;
+  }
+
+  #resume-print-body {
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 0 !important;
   }
 }
 

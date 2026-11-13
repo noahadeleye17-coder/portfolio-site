@@ -1,18 +1,15 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { 
-  Search, 
-  Command, 
-  FileText, 
-  Moon, 
-  Sun, 
-  Sliders, 
-  Copy, 
-  ExternalLink, 
-  Layers, 
-  Terminal, 
-  FolderGit2, 
-  Sparkles, 
-  Check, 
+import {
+  Search,
+  Command,
+  FileText,
+  Moon,
+  Sun,
+  Copy,
+  Layers,
+  Terminal,
+  FolderGit2,
+  Check,
   X,
   ArrowRight,
   User,
@@ -29,7 +26,6 @@ interface CommandPaletteProps {
   isDark: boolean;
   onToggleTheme: () => void;
   onOpenResume: () => void;
-  onOpenCustomizer: () => void;
   onOpenTerminal: () => void;
   onSelectProject: (project: Project) => void;
 }
@@ -41,7 +37,6 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
   isDark,
   onToggleTheme,
   onOpenResume,
-  onOpenCustomizer,
   onOpenTerminal,
   onSelectProject,
 }) => {
@@ -67,7 +62,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       id: 'nav-about',
       title: 'About & Principles',
       description: 'Navigate to biography, core values, and engineering background',
-      icon: <User className="w-4 h-4 text-[#CC9A24]" />,
+      icon: <User className="w-4 h-4 text-gold-500" />,
       category: 'Navigation',
       action: () => {
         onClose();
@@ -78,7 +73,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       id: 'nav-projects',
       title: 'Projects Showcase',
       description: 'Explore full-stack applications, AI architectures, and cloud services',
-      icon: <FolderGit2 className="w-4 h-4 text-[#CC9A24]" />,
+      icon: <FolderGit2 className="w-4 h-4 text-gold-500" />,
       category: 'Navigation',
       action: () => {
         onClose();
@@ -111,7 +106,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       id: 'nav-contact',
       title: 'Contact & Inquiry',
       description: 'Send a project inquiry or connect via social platforms',
-      icon: <Mail className="w-4 h-4 text-[#A8432F]" />,
+      icon: <Mail className="w-4 h-4 text-rust-600" />,
       category: 'Navigation',
       action: () => {
         onClose();
@@ -125,7 +120,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       id: 'action-resume',
       title: 'View & Download Resume',
       description: 'Open clean, printable resume PDF with complete achievements',
-      icon: <FileText className="w-4 h-4 text-[#CC9A24]" />,
+      icon: <FileText className="w-4 h-4 text-gold-500" />,
       category: 'Actions',
       action: () => {
         onClose();
@@ -147,22 +142,11 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       id: 'action-theme',
       title: isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode',
       description: isDark ? 'Activate clean high-contrast light theme' : 'Activate sleek dark mode theme',
-      icon: isDark ? <Sun className="w-4 h-4 text-amber-400" /> : <Moon className="w-4 h-4 text-[#5C4B3A]" />,
+      icon: isDark ? <Sun className="w-4 h-4 text-amber-400" /> : <Moon className="w-4 h-4 text-sand-800" />,
       category: 'Actions',
       action: () => {
         onToggleTheme();
         onClose();
-      },
-    },
-    {
-      id: 'action-customize',
-      title: 'Customize Portfolio Content',
-      description: 'Edit personal information, bio, stats, and projects in real-time',
-      icon: <Sliders className="w-4 h-4 text-[#CC9A24]" />,
-      category: 'Actions',
-      action: () => {
-        onClose();
-        onOpenCustomizer();
       },
     },
     {
@@ -183,7 +167,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
     id: `project-${project.id}`,
     title: project.title,
     description: `${project.category} • ${project.tags.slice(0, 3).join(', ')}`,
-    icon: <Layers className="w-4 h-4 text-[#D9A62E]" />,
+    icon: <Layers className="w-4 h-4 text-gold-400" />,
     category: 'Projects',
     action: () => {
       onClose();
@@ -234,18 +218,18 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
   return (
     <div
       id="command-palette-backdrop"
-      className="fixed inset-0 z-50 flex items-start justify-center pt-20 sm:pt-28 px-4 bg-[#2A211C]/60 backdrop-blur-sm animate-in fade-in duration-150"
+      className="fixed inset-0 z-50 flex items-start justify-center pt-20 sm:pt-28 px-4 bg-sand-950/60 backdrop-blur-sm animate-in fade-in duration-150"
       onClick={onClose}
     >
       <div
         id="command-palette-modal"
         onClick={(e) => e.stopPropagation()}
         onKeyDown={handleKeyDown}
-        className="w-full max-w-xl bg-white dark:bg-[#3A2F26] rounded-2xl border border-[#E4DBCB] dark:border-[#4A3C31] shadow-2xl overflow-hidden flex flex-col max-h-[80vh] transition-all"
+        className="w-full max-w-xl bg-white dark:bg-sand-900 rounded-2xl border border-sand-300 dark:border-sand-850 shadow-2xl overflow-hidden flex flex-col max-h-[80vh] transition-all"
       >
         {/* Search Header */}
-        <div className="flex items-center px-4 py-3.5 border-b border-[#E4DBCB] dark:border-[#4A3C31] gap-3">
-          <Search className="w-5 h-5 text-[#B9A98C] shrink-0" />
+        <div className="flex items-center px-4 py-3.5 border-b border-sand-300 dark:border-sand-850 gap-3">
+          <Search className="w-5 h-5 text-sand-600 shrink-0" />
           <input
             ref={inputRef}
             id="command-palette-input"
@@ -256,17 +240,17 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
               setQuery(e.target.value);
               setSelectedIndex(0);
             }}
-            className="w-full text-sm bg-transparent text-[#3A2F26] dark:text-white placeholder:text-[#B9A98C] focus:outline-none"
+            className="w-full text-sm bg-transparent text-sand-900 dark:text-white placeholder:text-sand-600 focus:outline-none"
           />
           {query ? (
             <button
               onClick={() => setQuery('')}
-              className="p-1 rounded-md text-[#B9A98C] hover:text-[#7A6B58] dark:hover:text-[#E4DBCB]"
+              className="p-1 rounded-md text-sand-600 hover:text-sand-700 dark:hover:text-sand-300"
             >
               <X className="w-4 h-4" />
             </button>
           ) : (
-            <kbd className="hidden sm:inline-block px-2 py-0.5 text-[11px] font-mono text-[#B9A98C] bg-[#EFE6D5] dark:bg-[#4A3C31] border border-[#E4DBCB] dark:border-[#5C4B3A] rounded-md">
+            <kbd className="hidden sm:inline-block px-2 py-0.5 text-[11px] font-mono text-sand-600 bg-sand-200 dark:bg-sand-850 border border-sand-300 dark:border-sand-800 rounded-md">
               ESC
             </kbd>
           )}
@@ -287,10 +271,10 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
           className="flex-1 overflow-y-auto p-2 space-y-1 max-h-96 scrollbar-none"
         >
           {filteredItems.length === 0 ? (
-            <div className="py-10 text-center text-[#9C8A6E] dark:text-[#B9A98C]">
+            <div className="py-10 text-center text-sand-600 dark:text-sand-400">
               <Command className="w-8 h-8 mx-auto mb-2 opacity-40" />
               <p className="text-sm font-medium">No matching commands found</p>
-              <p className="text-xs text-[#B9A98C] mt-0.5">Try typing "projects", "resume", or "skills"</p>
+              <p className="text-xs text-sand-600 mt-0.5">Try typing "projects", "resume", or "skills"</p>
             </div>
           ) : (
             filteredItems.map((item, index) => {
@@ -303,29 +287,29 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
                   onMouseEnter={() => setSelectedIndex(index)}
                   className={`w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-left transition-colors ${
                     isSelected
-                      ? 'bg-[#F6E9C4] dark:bg-[#3D2F12]/50 text-[#3A2F26] dark:text-white'
-                      : 'text-[#5C4B3A] dark:text-[#D3C6AF] hover:bg-[#F7F2E9] dark:hover:bg-[#4A3C31]/50'
+                      ? 'bg-gold-50 dark:bg-gold-950/50 text-sand-900 dark:text-white'
+                      : 'text-sand-800 dark:text-sand-400 hover:bg-sand-100 dark:hover:bg-sand-850/50'
                   }`}
                 >
                   <div className="flex items-center gap-3 min-w-0">
-                    <div className={`p-2 rounded-lg ${isSelected ? 'bg-[#F0DDA0] dark:bg-[#6E4C11]/60' : 'bg-[#EFE6D5] dark:bg-[#4A3C31]'}`}>
+                    <div className={`p-2 rounded-lg ${isSelected ? 'bg-gold-100 dark:bg-gold-900/60' : 'bg-sand-200 dark:bg-sand-850'}`}>
                       {item.icon}
                     </div>
                     <div className="min-w-0">
                       <div className="text-xs sm:text-sm font-semibold truncate flex items-center gap-2">
                         <span>{item.title}</span>
-                        <span className="text-[10px] uppercase font-mono px-1.5 py-0.2 rounded bg-[#EFE6D5] dark:bg-[#4A3C31] text-[#B9A98C]">
+                        <span className="text-[10px] uppercase font-mono px-1.5 py-0.5 rounded bg-sand-200 dark:bg-sand-850 text-sand-600">
                           {item.category}
                         </span>
                       </div>
-                      <div className="text-[11px] sm:text-xs text-[#9C8A6E] dark:text-[#B9A98C] truncate">
+                      <div className="text-[11px] sm:text-xs text-sand-600 dark:text-sand-400 truncate">
                         {item.description}
                       </div>
                     </div>
                   </div>
 
                   <ArrowRight
-                    className={`w-4 h-4 text-[#CC9A24] shrink-0 ml-2 transition-transform ${
+                    className={`w-4 h-4 text-gold-500 shrink-0 ml-2 transition-transform ${
                       isSelected ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-1'
                     }`}
                   />
@@ -336,7 +320,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
         </div>
 
         {/* Footer shortcuts helper */}
-        <div className="px-4 py-2.5 border-t border-[#EFE6D5] dark:border-[#4A3C31]/80 bg-[#F7F2E9] dark:bg-[#2A211C]/40 text-[11px] text-[#B9A98C] flex items-center justify-between font-mono">
+        <div className="px-4 py-2.5 border-t border-sand-200 dark:border-sand-850/80 bg-sand-100 dark:bg-sand-950/40 text-[11px] text-sand-600 flex items-center justify-between font-mono">
           <div className="flex items-center gap-3">
             <span>↑↓ Navigate</span>
             <span>↵ Select</span>
