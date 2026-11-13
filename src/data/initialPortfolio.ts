@@ -1,47 +1,41 @@
 import { ProfileData } from '../types';
 import offCampusHubImage from '../Assets/offcampushub.webp';
 import commitmentIssuesImage from '../Assets/commitment-issues.webp';
-import vendorStorefrontImage from '../Assets/vendor-storefront.webp';
 import jobBoardImage from '../Assets/job-board.webp';
 
-export const defaultPortfolioData: ProfileData = {
+export const portfolioData: ProfileData = {
   name: 'Noah Adeleye',
   title: 'Full-Stack Developer & Product Builder',
-  headline: 'I build practical web products for Nigerian users: housing tools for FUTA students, WhatsApp-first storefronts for vendors, and playful developer utilities that still respect the stack.',
+  headline:
+    'I build practical products for real users: a housing platform for FUTA students, backend services at Markelo, and ML experiments on Nigerian-language news.',
   email: 'noahadeleye17@gmail.com',
-  location: 'Lagos, Nigeria',
+  location: 'Lekki, Lagos, Nigeria',
   availability: 'Open to internships, freelance work, and collaborations',
   avatarUrl: 'https://github.com/noahadeleye17-coder.png',
   bioParagraphs: [
-    "Hi, I'm Noah — a full-stack developer and Computer Information Systems student at the Federal University of Technology, Akure (FUTA).",
-    "I like building things that solve problems people around me actually have. Off-Campus Hub started because finding off-campus housing and roommates near FUTA was a mess of WhatsApp groups and word of mouth, so I built a real listings and roommate-matching platform for it, end to end — backend, frontend, deployment, the works.",
-    "Alongside that I'm working on a WhatsApp-order storefront builder for Nigerian vendors, completing a backend development internship with CodeAlpha, and shipping smaller solo projects for fun. I work mainly in Node.js/Express and MongoDB on the backend, with React/Next.js or focused vanilla JS on the frontend depending on what the product actually needs."
+    "Hi, I'm Noah — a full-stack developer and Computer and Information Systems student at the Federal University of Technology, Akure (FUTA), based in Lekki, Lagos.",
+    'I like building things that solve problems people around me actually have. Off-Campus Hub started because finding off-campus housing and roommates near FUTA was a mess of WhatsApp groups and word of mouth, so I built a real listings and roommate-matching platform for it, end to end — including an AI-assisted admin tool that parses raw landlord WhatsApp messages into structured listings.',
+    "These days I'm a backend engineer at Markelo, co-technical lead of the Google Developer Group on campus at FUTA, and a DSN AI Bootcamp alum, where I fine-tuned multilingual models for Nigerian-language news. I work mainly in Node.js/Express and MongoDB on the backend, with React/Next.js on the frontend.",
   ],
-  stats: {
-    yearsExperience: 2,
-    completedProjects: 3,
-    satisfiedClients: 0,
-    codeContributions: '10+'
-  },
   socialLinks: [
     {
       platform: 'github',
       label: 'GitHub',
       url: 'https://github.com/noahadeleye17-coder',
-      username: 'noahadeleye17-coder'
+      username: 'noahadeleye17-coder',
     },
     {
       platform: 'linkedin',
       label: 'LinkedIn',
       url: 'https://www.linkedin.com/in/noah-adeleye/',
-      username: 'noah-adeleye'
+      username: 'noah-adeleye',
     },
     {
       platform: 'email',
       label: 'Email',
       url: 'mailto:noahadeleye17@gmail.com',
-      username: 'noahadeleye17@gmail.com'
-    }
+      username: 'noahadeleye17@gmail.com',
+    },
   ],
   skillCategories: [
     {
@@ -49,80 +43,86 @@ export const defaultPortfolioData: ProfileData = {
       description: 'Core interface technologies.',
       iconName: 'Layout',
       skills: [
-        { name: 'JavaScript', iconSlug: 'javascript', level: 85, experience: 'Active use', highlighted: true },
-        { name: 'TypeScript', iconSlug: 'typescript', level: 75, experience: 'Active use' },
-        { name: 'HTML5', iconSlug: 'html5', level: 88, experience: 'Active use', highlighted: true },
-        { name: 'CSS3', iconSlug: 'css3', level: 88, experience: 'Active use', highlighted: true },
-        { name: 'React', iconSlug: 'react', level: 75, experience: 'Active use' },
-        { name: 'Next.js', iconSlug: 'nextjs', level: 75, experience: 'Active use' }
-      ]
+        { name: 'JavaScript', iconSlug: 'javascript' },
+        { name: 'TypeScript', iconSlug: 'typescript' },
+        { name: 'HTML5', iconSlug: 'html5' },
+        { name: 'CSS3', iconSlug: 'css3' },
+        { name: 'React', iconSlug: 'react' },
+        { name: 'Next.js', iconSlug: 'nextjs' },
+        { name: 'Tailwind CSS', iconSlug: 'tailwindcss' },
+      ],
     },
     {
       title: 'Backend & Data',
       description: 'Application and data foundations.',
       iconName: 'Server',
       skills: [
-        { name: 'Node.js', iconSlug: 'nodejs', level: 88, experience: 'Active use', highlighted: true },
-        { name: 'Express', iconSlug: 'express', level: 88, experience: 'Active use', highlighted: true },
-        { name: 'MongoDB', iconSlug: 'mongodb', level: 85, experience: 'Active use', highlighted: true },
-        { name: 'PostgreSQL', iconSlug: 'postgresql', level: 70, experience: 'Active use' },
-        { name: 'REST APIs', level: 82, experience: 'Active use' }
-      ]
+        { name: 'Node.js', iconSlug: 'nodejs' },
+        { name: 'Express', iconSlug: 'express' },
+        { name: 'MongoDB', iconSlug: 'mongodb' },
+        { name: 'PostgreSQL', iconSlug: 'postgresql' },
+        { name: 'REST APIs' },
+      ],
     },
     {
       title: 'Workflow',
       description: 'Versioning, delivery, and collaboration.',
       iconName: 'GitBranch',
       skills: [
-        { name: 'Docker', iconSlug: 'docker', level: 70, experience: 'Active use' },
-        { name: 'Git', iconSlug: 'git', level: 82, experience: 'Active use', highlighted: true },
-        { name: 'GitHub', iconSlug: 'github', level: 82, experience: 'Active use', highlighted: true },
-        { name: 'GitHub Actions', iconSlug: 'githubactions', level: 65, experience: 'Active use' }
-      ]
+        { name: 'Git', iconSlug: 'git' },
+        { name: 'GitHub', iconSlug: 'github' },
+        { name: 'GitHub Actions', iconSlug: 'githubactions' },
+        { name: 'Docker', iconSlug: 'docker' },
+      ],
     },
     {
       title: 'Languages & Platforms',
       description: 'Languages and platforms I build in beyond the web stack.',
       iconName: 'Code2',
       skills: [
-        { name: 'Python', iconSlug: 'python', level: 72, experience: 'Active use' },
-        { name: 'C', iconSlug: 'c', level: 62, experience: 'Fundamentals' },
-        { name: 'Go', iconSlug: 'go', level: 55, experience: 'Learning' },
-        { name: 'Rust', iconSlug: 'rust', level: 45, experience: 'Learning' },
-        { name: 'Flutter', iconSlug: 'flutter', level: 50, experience: 'Learning' },
-        { name: 'Dart', iconSlug: 'dart', level: 50, experience: 'Learning' }
-      ]
-    }
+        { name: 'Python', iconSlug: 'python' },
+        { name: 'C', iconSlug: 'c' },
+        { name: 'Go', iconSlug: 'go' },
+        { name: 'Rust', iconSlug: 'rust' },
+        { name: 'Flutter', iconSlug: 'flutter' },
+        { name: 'Dart', iconSlug: 'dart' },
+      ],
+    },
   ],
   projects: [
     {
       id: 'off-campus-hub',
       title: 'Off-Campus Hub',
       subtitle: 'Student housing and roommate-matching platform for FUTA students',
-      description: 'A full-stack listings directory connecting FUTA students with off-campus housing and compatible roommates — built and shipped solo, live in production.',
-      fullDescription: 'Off-Campus Hub replaces the scattered WhatsApp groups and word-of-mouth students relied on to find off-campus housing near FUTA. Students can browse verified listings with photos and video, filter by gate/location and price, and find roommates through a compatibility-based matching system with a mutual-connect privacy flow. Landlords get their own dashboard to manage listings, and admins get a full control panel to manage users, listings, and site content.',
+      description:
+        'A full-stack listings directory connecting FUTA students with off-campus housing and compatible roommates — built and shipped solo, live in production.',
+      fullDescription:
+        'Off-Campus Hub replaces the scattered WhatsApp groups and word-of-mouth students relied on to find off-campus housing near FUTA. Students can browse verified listings with photos and video, filter by gate/location and price, and find roommates through an AI-scored compatibility matching system with a mutual-connect privacy flow. Landlords get their own dashboard, and admins get an AI-assisted control panel that can parse raw landlord WhatsApp messages into structured listing data.',
       category: 'Full Stack',
       image: offCampusHubImage,
-      tags: ['Node.js', 'Express', 'MongoDB', 'Mongoose', 'JWT', 'Google OAuth', 'Cloudinary', 'Leaflet', 'Vanilla JS'],
-      metrics: 'Live production platform for FUTA housing discovery',
+      tags: ['Node.js', 'Express', 'MongoDB', 'Gemini API', 'JWT', 'Google OAuth', 'Cloudinary'],
+      metrics: 'Live in production at offcampushub.ng',
       githubUrl: 'https://github.com/noahadeleye17-coder/campus-housing',
       liveUrl: 'https://offcampushub.ng',
       featured: true,
       highlights: [
-        'Built roommate matching with compatibility scoring and a privacy-gated mutual connect flow',
-        'Built a full admin dashboard for managing all listings, users, and site content',
-        'Added server-side rendering for listing pages so shared links unfurl correctly with real metadata',
-        'Shipped as an installable PWA, with logged-in students and landlords landing straight in their own dashboard',
-        'WhatsApp deep-link contact flow so students can message landlords directly, pre-filled with listing context'
+        'Shipped an AI-assisted admin tool (Gemini API) that parses raw landlord WhatsApp messages into structured listing data',
+        'Built AI-scored roommate compatibility matching with a privacy-gated mutual connect flow',
+        'Added server-side rendering and a dynamic sitemap so shared listing links rank and unfurl correctly',
+        'Building a Capacitor-wrapped installable PWA for Play Store distribution',
+        'Full admin dashboard for managing all listings, users, and site content',
       ],
-      architectureNotes: 'Node.js/Express backend with MongoDB Atlas via Mongoose, JWT and Google OAuth for auth, Cloudinary for media storage with a Sharp-based image pipeline, and a vanilla HTML/CSS/JS frontend with Leaflet for maps. Deployed on Render with a custom domain.'
+      architectureNotes:
+        'Node.js/Express backend with MongoDB Atlas via Mongoose, JWT and Google OAuth for auth, the Gemini API for listing parsing and roommate scoring, Cloudinary for media with a Sharp-based image pipeline, and a vanilla HTML/CSS/JS frontend with Leaflet for maps. Deployed on Render with a custom domain.',
     },
     {
       id: 'commitment-issues',
       title: 'Commitment Issues',
       subtitle: 'A shareable git-commit personality readout',
-      description: 'A fun web app that turns your git commit history into a shareable personality readout — streaks, peak coding hours, messiest day, and a personality archetype.',
-      fullDescription: 'Connect your GitHub account (or paste a git log) and Commitment Issues analyzes your commit history to generate a shareable personality readout: your commit streaks, peak coding hours, your messiest commit day, and an overall developer archetype, complete with a dynamic social share image.',
+      description:
+        'A fun web app that turns your git commit history into a shareable personality readout — streaks, peak coding hours, messiest day, and a personality archetype.',
+      fullDescription:
+        'Connect your GitHub account (or paste a git log) and Commitment Issues analyzes your commit history to generate a shareable personality readout: your commit streaks, peak coding hours, your messiest commit day, and an overall developer archetype, complete with a dynamic social share image.',
       category: 'Mobile & Web',
       image: commitmentIssuesImage,
       tags: ['Next.js', 'TypeScript', 'GitHub OAuth', 'Vercel'],
@@ -131,18 +131,44 @@ export const defaultPortfolioData: ProfileData = {
       liveUrl: 'https://commitment-issues-alpha.vercel.app',
       featured: true,
       highlights: [
-        'Built GitHub OAuth flow to pull a user\'s real commit history',
+        "Built GitHub OAuth flow to pull a user's real commit history",
         'Generated dynamic Open Graph share images per result using next/og',
-        'Added scroll-reveal animations to the results page for a more polished reveal'
+        'Added scroll-reveal animations to the results page for a more polished reveal',
       ],
-      architectureNotes: 'Next.js app deployed on Vercel, using GitHub OAuth for repo access and next/og for dynamic social share images.'
+      architectureNotes:
+        'Next.js app deployed on Vercel, using GitHub OAuth for repo access and next/og for dynamic social share images.',
+    },
+    {
+      id: 'news-classification',
+      title: 'Multilingual News Classification',
+      subtitle: 'mT5 topic classification & headline generation for Nigerian languages — DSN AI Bootcamp',
+      description:
+        'Fine-tuned mT5-small with LoRA for topic classification and headline generation on Hausa, Igbo, Yoruba, and Nigerian Pidgin news text.',
+      fullDescription:
+        'Built at the DSN AI Bootcamp under a sub-1B-parameter, single-GPU compute constraint: mT5-small fine-tuned with LoRA for topic classification and headline generation across Hausa, Igbo, Yoruba, and Nigerian Pidgin news text. Along the way I diagnosed a multi-task collapse — the model defaulting to the majority class — and resolved it by splitting into dedicated classification and generation models.',
+      category: 'AI & ML',
+      image: '',
+      tags: ['Python', 'mT5', 'LoRA', 'Kaggle'],
+      metrics: '74.86% classification accuracy',
+      githubUrl: '',
+      liveUrl: '',
+      featured: false,
+      highlights: [
+        'Fine-tuned mT5-small with LoRA on four Nigerian languages under a sub-1B-parameter, single-GPU constraint',
+        'Diagnosed a multi-task collapse and resolved it by splitting into dedicated classification and generation models',
+        'Reached 74.86% classification accuracy',
+      ],
+      architectureNotes:
+        'mT5-small with LoRA adapters trained on Kaggle GPUs; separate classification and generation models after diagnosing multi-task collapse in the joint setup.',
     },
     {
       id: 'codealpha-job-board',
       title: 'Job Board Platform',
       subtitle: 'Backend task for the CodeAlpha Backend Development internship',
-      description: 'A backend-focused job board platform built as part of a CodeAlpha Backend Development internship task.',
-      fullDescription: 'Built as one of the required tasks for a CodeAlpha Backend Development internship: a job board platform with the same backend stack used across my other projects, covering the core flows a job board needs end to end.',
+      description:
+        'A backend-focused job board platform built as part of a CodeAlpha Backend Development internship task.',
+      fullDescription:
+        'Built as one of the required tasks for a CodeAlpha Backend Development internship: a job board platform covering job postings, applications, and admin management end to end, using the same backend stack as my other projects.',
       category: 'Full Stack',
       image: jobBoardImage,
       tags: ['Node.js', 'Express', 'MongoDB', 'Mongoose'],
@@ -150,67 +176,63 @@ export const defaultPortfolioData: ProfileData = {
       liveUrl: '',
       featured: false,
       highlights: [
-        'Completed as part of the CodeAlpha Backend Development internship',
-        'Reused and reinforced the same Node/Express/MongoDB patterns from Off-Campus Hub'
+        'Covered job postings, applications, and admin management end to end',
+        'Reused and reinforced the same Node/Express/MongoDB patterns from Off-Campus Hub',
       ],
-      architectureNotes: 'Node.js/Express with MongoDB via Mongoose, following the same backend conventions as my other projects.'
+      architectureNotes:
+        'Node.js/Express with MongoDB via Mongoose, following the same backend conventions as my other projects.',
     },
-    {
-      id: 'vendor-storefront',
-      title: 'Vendor Storefront Platform',
-      subtitle: 'WhatsApp-order storefront builder for Nigerian vendors (in development)',
-      description: 'A multi-tenant platform where Nigerian vendors can build their own customizable storefront and take orders straight through WhatsApp — currently in development.',
-      fullDescription: 'Vendors sign up, build a customizable storefront (products, colors, fonts, layout), and get a shareable personal link. Orders route through a pre-filled WhatsApp message rather than an in-app checkout, so vendors keep direct control of their buyer relationships and pricing — deliberately staying out of payment, unlike most competitors in this space.',
-      category: 'Full Stack',
-      image: vendorStorefrontImage,
-      tags: ['Supabase', 'WhatsApp API', 'Mobile-first'],
-      metrics: 'MVP in development for WhatsApp-native selling',
-      githubUrl: '',
-      liveUrl: '',
-      featured: false,
-      highlights: [
-        'Designed a self-serve MVP: signup/login, product CRUD, theme picker, single-tap WhatsApp order button',
-        'Deliberately excluded payment processing so vendors keep control of pricing and buyer relationships',
-        'Building mobile-first for the target audience of local vendors'
-      ],
-      architectureNotes: 'Path-based storefront URLs (e.g. /store/vendorname), Supabase for auth, Postgres, and storage.'
-    }
   ],
   experiences: [
     {
-      id: 'exp-1',
-      role: 'Backend Development Intern',
-      company: 'CodeAlpha',
-      period: '2026',
-      location: 'Remote',
+      id: 'exp-och',
+      role: 'Founder & Solo Developer',
+      company: 'Off-Campus Hub',
+      period: 'Oct 2025 — Present',
+      location: 'Nigeria (Remote)',
       description: [
-        'Completing a Backend Development internship requiring 2-3 backend tasks built end to end and shared via GitHub and a video walkthrough.',
-        'Built a Job Board Platform using Node.js, Express, and MongoDB, following production-style backend conventions.',
-        'Currently building an Event Registration System supporting multiple event categories, capacity limits, and waitlists.'
+        'Founded and built solo a full-stack housing and roommate-matching platform for FUTA students — Node.js/Express with MongoDB/Mongoose, JWT and Google OAuth, deployed to offcampushub.ng on Render.',
+        'Shipped an AI-assisted admin tool (Gemini API) that parses raw landlord WhatsApp messages into structured listing data, and an AI-scored roommate compatibility matching system.',
+        'Improved discoverability and reliability with server-side rendering for SEO, a dynamic sitemap, and a Capacitor-wrapped installable PWA in progress for Play Store distribution.',
       ],
-      technologies: ['Node.js', 'Express', 'MongoDB', 'Mongoose']
+      technologies: ['Node.js', 'Express', 'MongoDB', 'Gemini API', 'Google OAuth', 'Render'],
     },
     {
-      id: 'exp-2',
-      role: 'Founder & Full-Stack Developer',
-      company: 'Off-Campus Hub',
-      period: '2026 — Present',
-      location: 'Lagos, Nigeria',
+      id: 'exp-markelo',
+      role: 'Backend Engineer',
+      company: 'Markelo',
+      period: 'Oct 2026 — Present',
+      location: 'Remote',
       description: [
-        'Designed, built, and deployed a full-stack student housing and roommate-matching platform solo, from database schema to production deployment.',
-        'Built a full admin dashboard, PWA support, and a server-side rendering fix so shared listing links unfurl correctly.',
-        'Handled the entire product lifecycle: auth, media pipeline, search and filtering, SEO, and ongoing post-launch polish.'
+        'Design, build, and maintain backend services and REST APIs powering the Markelo platform.',
+        'Collaborate with frontend and product teams to deliver features from specification through to production.',
       ],
-      technologies: ['Node.js', 'Express', 'MongoDB', 'JWT', 'Google OAuth', 'Cloudinary', 'Leaflet']
-    }
+      technologies: ['Backend services', 'REST APIs'],
+    },
+    {
+      id: 'exp-gdg',
+      role: 'Co-Technical Lead',
+      company: 'Google Developer Group on Campus, FUTA',
+      period: 'Jul 2026 — Present',
+      location: 'Nigeria',
+      description: [
+        'Co-lead a technical team organizing events and bootcamps for the campus developer community.',
+        'Run outreach and teaching sessions introducing young people to technical stacks and computer science fundamentals.',
+      ],
+      technologies: ['Developer community', 'Workshops', 'Mentoring'],
+    },
   ],
   education: [
     {
       id: 'edu-1',
-      degree: 'Computer Information Systems',
+      degree: 'B.Tech, Computer and Information Systems',
       institution: 'Federal University of Technology, Akure (FUTA)',
-      period: 'Ongoing — 3rd year',
-      details: 'Coursework in software engineering fundamentals, databases, and systems design, alongside independently building and shipping production web applications.'
-    }
-  ]
+      period: 'Expected Sep 2029',
+      details:
+        'Coursework in software engineering fundamentals, databases, and systems design, alongside shipping production web applications and co-leading the campus Google Developer Group.',
+    },
+  ],
 };
+
+/** @deprecated kept as an alias while older imports migrate */
+export const defaultPortfolioData = portfolioData;

@@ -1,4 +1,4 @@
-export type ProjectCategory = 'All' | 'Full Stack' | 'AI & ML' | 'Mobile & Web' | 'Cloud & Systems';
+export type ProjectCategory = 'Full Stack' | 'AI & ML' | 'Mobile & Web';
 
 export interface SocialLink {
   platform: 'github' | 'linkedin' | 'twitter' | 'email' | 'website';
@@ -10,9 +10,6 @@ export interface SocialLink {
 export interface SkillItem {
   name: string;
   iconSlug?: string;
-  level: number; // 0-100
-  experience: string;
-  highlighted?: boolean;
 }
 
 export interface SkillCategory {
@@ -28,7 +25,8 @@ export interface Project {
   subtitle: string;
   description: string;
   fullDescription: string;
-  category: Exclude<ProjectCategory, 'All'>;
+  category: ProjectCategory;
+  /** Empty string = no screenshot; cards without one render text-only. */
   image: string;
   tags: string[];
   metrics?: string;
@@ -63,17 +61,10 @@ export interface ProfileData {
   title: string;
   headline: string;
   email: string;
-  phone?: string;
   location: string;
   availability: string;
   avatarUrl: string;
   bioParagraphs: string[];
-  stats: {
-    yearsExperience: number;
-    completedProjects: number;
-    satisfiedClients: number;
-    codeContributions: string;
-  };
   socialLinks: SocialLink[];
   skillCategories: SkillCategory[];
   projects: Project[];
