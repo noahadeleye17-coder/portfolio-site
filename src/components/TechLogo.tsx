@@ -320,7 +320,7 @@ export const TechLogo: React.FC<TechLogoProps> = ({ name, iconSlug, className = 
   // Default fallback badge with nice typography
   const initials = name.slice(0, 2).toUpperCase();
   return (
-    <div className={`flex items-center justify-center rounded-lg bg-[#B9861F] text-white font-mono font-bold text-xs shadow-xs ${className}`}>
+    <div className={`flex items-center justify-center rounded-lg bg-gold-600 text-white font-mono font-bold text-xs shadow-xs ${className}`}>
       {initials}
     </div>
   );

@@ -21,32 +21,32 @@ export const Footer: React.FC<FooterProps> = ({ profile }) => {
   };
 
   return (
-    <footer id="main-footer" className="relative overflow-hidden border-t border-[#E4DBCB] bg-gradient-to-br from-[#FFFDF8] via-[#F8EED9] to-[#F3D9A0] dark:border-[#4A3C31] dark:from-[#2A211C] dark:via-[#33271F] dark:to-[#4A351B] transition-colors">
-      <div className="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-[#D9A62E]/20 blur-3xl dark:bg-[#D9A62E]/10" />
-      <div className="pointer-events-none absolute -bottom-32 left-1/3 h-72 w-72 rounded-full bg-[#B9861F]/15 blur-3xl dark:bg-[#B9861F]/10" />
+    <footer id="main-footer" className="relative overflow-hidden border-t border-sand-300 bg-gradient-to-br from-sand-50 via-sand-100 to-gold-100 dark:border-sand-850 dark:from-sand-950 dark:via-sand-900 dark:to-gold-950 transition-colors">
+      <div className="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-gold-400/20 blur-3xl dark:bg-gold-400/10" />
+      <div className="pointer-events-none absolute -bottom-32 left-1/3 h-72 w-72 rounded-full bg-gold-600/15 blur-3xl dark:bg-gold-600/10" />
 
       <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
-        <div className="mb-10 grid gap-8 overflow-hidden rounded-[2rem] border border-[#E8C765]/60 bg-[#FFF9EE]/65 p-5 shadow-sm backdrop-blur-sm dark:border-[#8A6015]/50 dark:bg-[#2A211C]/55 sm:p-7 lg:grid-cols-[1fr_auto] lg:items-center">
+        <div className="mb-10 grid gap-8 overflow-hidden rounded-[2rem] border border-gold-200/60 bg-sand-50/65 p-5 shadow-sm backdrop-blur-sm dark:border-gold-800/50 dark:bg-sand-950/55 sm:p-7 lg:grid-cols-[1fr_auto] lg:items-center">
           <div className="max-w-xl">
-            <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#E8C765]/70 bg-[#F6E9C4]/80 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-[#8A6015] dark:border-[#8A6015]/60 dark:bg-[#3D2F12]/60 dark:text-[#D9A62E]">
+            <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-gold-200/70 bg-gold-50/80 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-gold-800 dark:border-gold-800/60 dark:bg-gold-950/60 dark:text-gold-400">
               <Sparkles className="h-3.5 w-3.5" />
               <span>Still building</span>
             </div>
-            <h2 className="max-w-lg text-2xl font-extrabold tracking-tight text-[#3A2F26] dark:text-white sm:text-3xl">
+            <h2 className="max-w-lg text-2xl font-extrabold tracking-tight text-sand-900 dark:text-white sm:text-3xl">
               Good products start with a useful idea.
             </h2>
-            <p className="mt-3 max-w-lg text-sm leading-relaxed text-[#7A6B58] dark:text-[#B9A98C]">
+            <p className="mt-3 max-w-lg text-sm leading-relaxed text-sand-700 dark:text-sand-400">
               Thanks for making it all the way down here. I’m always up for turning a rough idea into something people can actually use.
             </p>
           </div>
 
-          <div className="relative mx-auto w-44 rotate-2 rounded-2xl border-4 border-white bg-[#B9861F] p-1.5 shadow-xl transition-transform duration-300 hover:rotate-0 dark:border-[#E4DBCB]/20 sm:mr-4">
-            <div className="absolute -right-3 -top-4 rounded-full bg-[#3A2F26] px-2.5 py-1 font-mono text-[10px] font-bold text-[#F6E9C4] shadow-md dark:bg-[#D9A62E] dark:text-[#2A211C]">
+          <div className="relative mx-auto w-44 rotate-2 rounded-2xl border-4 border-white bg-gold-600 p-1.5 shadow-xl transition-transform duration-300 hover:rotate-0 dark:border-sand-300/20 sm:mr-4">
+            <div className="absolute -right-3 -top-4 rounded-full bg-sand-900 px-2.5 py-1 font-mono text-[10px] font-bold text-gold-50 shadow-md dark:bg-gold-400 dark:text-sand-950">
               ship it
             </div>
-            <div className="aspect-square overflow-hidden rounded-xl bg-[#F6E9C4] dark:bg-[#4A3C31]">
+            <div className="aspect-square overflow-hidden rounded-xl bg-gold-50 dark:bg-sand-850">
               {avatarFailed ? (
-                <div className="flex h-full items-center justify-center font-mono text-5xl font-bold text-[#B9861F] dark:text-[#D9A62E]">
+                <div className="flex h-full items-center justify-center font-mono text-5xl font-bold text-gold-600 dark:text-gold-400">
                   {profile.name.charAt(0)}
                 </div>
               ) : (
@@ -65,41 +65,41 @@ export const Footer: React.FC<FooterProps> = ({ profile }) => {
           </div>
         </div>
         
-        <div className="flex flex-col md:flex-row items-center justify-between gap-8 pb-12 border-b border-[#EFE6D5] dark:border-[#4A3C31]/80">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-8 pb-12 border-b border-sand-200 dark:border-sand-850/80">
           
           {/* Brand & Bio snippet */}
           <div className="text-center md:text-left space-y-2 max-w-sm">
             <div className="flex items-center justify-center md:justify-start gap-2.5">
-              <div className="w-7 h-7 rounded-lg bg-[#B9861F] dark:bg-[#CC9A24] text-white flex items-center justify-center font-mono font-bold text-xs">
+              <div className="w-7 h-7 rounded-lg bg-gold-600 dark:bg-gold-500 text-white flex items-center justify-center font-mono font-bold text-xs">
                 <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M7 6 L13 12 L7 18" />
                   <rect x="15" y="15" width="6.5" height="2" rx="1" fill="currentColor" stroke="none" />
                 </svg>
               </div>
-              <span className="font-bold text-lg text-[#3A2F26] dark:text-white">
+              <span className="font-bold text-lg text-sand-900 dark:text-white">
                 {profile.name}
               </span>
             </div>
-            <p className="text-xs sm:text-sm text-[#9C8A6E] dark:text-[#B9A98C]">
-              {profile.title} • Designing scalable architectures & modern web and mobile systems.
+            <p className="text-xs sm:text-sm text-sand-600 dark:text-sand-400">
+              {profile.title} • Building useful products from local problems.
             </p>
           </div>
 
           {/* Quick Section Links */}
-          <div className="flex flex-wrap items-center justify-center gap-6 text-xs sm:text-sm font-medium text-[#7A6B58] dark:text-[#B9A98C]">
-            <a href="#about" className="hover:text-[#B9861F] dark:hover:text-[#D9A62E] transition-colors">
+          <div className="flex flex-wrap items-center justify-center gap-6 text-xs sm:text-sm font-medium text-sand-700 dark:text-sand-400">
+            <a href="#about" className="hover:text-gold-600 dark:hover:text-gold-400 transition-colors">
               About
             </a>
-            <a href="#projects" className="hover:text-[#B9861F] dark:hover:text-[#D9A62E] transition-colors">
+            <a href="#projects" className="hover:text-gold-600 dark:hover:text-gold-400 transition-colors">
               Projects
             </a>
-            <a href="#skills" className="hover:text-[#B9861F] dark:hover:text-[#D9A62E] transition-colors">
-              Skills
+            <a href="#skills" className="hover:text-gold-600 dark:hover:text-gold-400 transition-colors">
+              Stack
             </a>
-            <a href="#experience" className="hover:text-[#B9861F] dark:hover:text-[#D9A62E] transition-colors">
+            <a href="#experience" className="hover:text-gold-600 dark:hover:text-gold-400 transition-colors">
               Experience
             </a>
-            <a href="#contact" className="hover:text-[#B9861F] dark:hover:text-[#D9A62E] transition-colors">
+            <a href="#contact" className="hover:text-gold-600 dark:hover:text-gold-400 transition-colors">
               Contact
             </a>
           </div>
@@ -114,7 +114,7 @@ export const Footer: React.FC<FooterProps> = ({ profile }) => {
                 target={social.platform === 'email' ? '_self' : '_blank'}
                 rel="noreferrer noopener"
                 aria-label={social.label}
-                className="p-2.5 rounded-xl bg-[#EFE6D5] hover:bg-[#E4DBCB] dark:bg-[#4A3C31] dark:hover:bg-[#5C4B3A] text-[#7A6B58] dark:text-[#D3C6AF] hover:text-[#B9861F] dark:hover:text-[#D9A62E] transition-all hover:scale-105"
+                className="p-2.5 rounded-xl bg-sand-200 hover:bg-sand-300 dark:bg-sand-850 dark:hover:bg-sand-800 text-sand-700 dark:text-sand-400 hover:text-gold-600 dark:hover:text-gold-400 transition-all hover:scale-105"
                 title={social.label}
               >
                 {social.platform === 'github' && <Github className="w-4 h-4" />}
@@ -127,7 +127,7 @@ export const Footer: React.FC<FooterProps> = ({ profile }) => {
         </div>
 
         {/* Bottom Bar: Copyright & Back to Top */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#9C8A6E] dark:text-[#B9A98C]">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sand-600 dark:text-sand-400">
           <div className="flex items-center gap-1.5">
             <span suppressHydrationWarning>© {new Date().getFullYear()} {profile.name}. All rights reserved.</span>
           </div>
@@ -136,7 +136,7 @@ export const Footer: React.FC<FooterProps> = ({ profile }) => {
             <button
               id="back-to-top-btn"
               onClick={scrollToTop}
-              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#7A6B58] dark:text-[#B9A98C] hover:text-[#B9861F] dark:hover:text-[#D9A62E] transition-colors"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-sand-700 dark:text-sand-400 hover:text-gold-600 dark:hover:text-gold-400 transition-colors"
             >
               <span>Back to Top</span>
               <ArrowUp className="w-3.5 h-3.5" />

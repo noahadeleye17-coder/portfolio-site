@@ -23,14 +23,14 @@ export const Experience: React.FC<ExperienceProps> = ({ experiences, education }
         
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#F6E9C4] dark:bg-[#3D2F12]/50 border border-[#E8C765] dark:border-[#8A6015]/50 text-[#B9861F] dark:text-[#D9A62E] text-xs font-semibold uppercase tracking-wider mb-3">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-gold-50 dark:bg-gold-950/50 border border-gold-200 dark:border-gold-800/50 text-gold-600 dark:text-gold-400 text-xs font-semibold uppercase tracking-wider mb-3">
             <Briefcase className="w-3.5 h-3.5" />
             <span>Career History</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#3A2F26] dark:text-white tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-sand-900 dark:text-white tracking-tight">
             Experience & Education
           </h2>
-          <p className="mt-3 text-base text-[#7A6B58] dark:text-[#B9A98C] leading-relaxed">
+          <p className="mt-3 text-base text-sand-700 dark:text-sand-400 leading-relaxed">
             Work so far.
           </p>
         </div>
@@ -41,39 +41,39 @@ export const Experience: React.FC<ExperienceProps> = ({ experiences, education }
           {/* Work Experience Timeline */}
           <div className="lg:col-span-7 space-y-6">
             <div className="flex items-center gap-2.5 mb-6">
-              <div className="p-2 rounded-lg bg-[#F6E9C4] dark:bg-[#3D2F12]/50 text-[#B9861F] dark:text-[#D9A62E]">
+              <div className="p-2 rounded-lg bg-gold-50 dark:bg-gold-950/50 text-gold-600 dark:text-gold-400">
                 <Briefcase className="w-5 h-5" />
               </div>
-              <h3 className="text-xl font-bold text-[#3A2F26] dark:text-white">
+              <h3 className="text-xl font-bold text-sand-900 dark:text-white">
                 Work Experience
               </h3>
             </div>
 
-            <div className="relative border-l-2 border-[#E4DBCB] dark:border-[#4A3C31] ml-3 sm:ml-4 space-y-8 pl-6 sm:pl-8">
+            <div className="relative border-l-2 border-sand-300 dark:border-sand-850 ml-3 sm:ml-4 space-y-8 pl-6 sm:pl-8">
               {experiences.map((exp, index) => (
                 <div key={exp.id} className="relative group">
                   {/* Timeline Dot */}
-                  <div className="absolute -left-[31px] sm:-left-[39px] top-1.5 w-3.5 h-3.5 rounded-full bg-white dark:bg-[#2A211C] border-2 border-[#B9861F] dark:border-[#D9A62E] group-hover:scale-125 transition-transform" />
+                  <div className="absolute -left-[31px] sm:-left-[39px] top-1.5 w-3.5 h-3.5 rounded-full bg-white dark:bg-sand-950 border-2 border-gold-600 dark:border-gold-400 group-hover:scale-125 transition-transform" />
 
                   {/* Card Content */}
-                  <div className="rounded-2xl bg-white dark:bg-[#3A2F26] p-5 sm:p-6 border border-[#E4DBCB] dark:border-[#4A3C31] shadow-xs hover:border-[#D3C6AF] dark:hover:border-[#5C4B3A] transition-colors">
+                  <div className="rounded-2xl bg-white dark:bg-sand-900 p-5 sm:p-6 border border-sand-300 dark:border-sand-850 shadow-xs hover:border-sand-400 dark:hover:border-sand-800 transition-colors">
                     <div className="flex flex-wrap items-start justify-between gap-2 mb-2">
                       <div>
-                        <h4 className="text-base sm:text-lg font-bold text-[#3A2F26] dark:text-white">
+                        <h4 className="text-base sm:text-lg font-bold text-sand-900 dark:text-white">
                           {exp.role}
                         </h4>
-                        <div className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#B9861F] dark:text-[#D9A62E]">
+                        <div className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-gold-600 dark:text-gold-400">
                           <Building2 className="w-3.5 h-3.5" />
                           <span>{exp.company}</span>
                         </div>
                       </div>
 
-                      <div className="flex flex-col sm:items-end text-xs text-[#9C8A6E] dark:text-[#B9A98C] font-mono">
-                        <div className="flex items-center gap-1.5 bg-[#EFE6D5] dark:bg-[#4A3C31] px-2.5 py-1 rounded-md">
+                      <div className="flex flex-col sm:items-end text-xs text-sand-600 dark:text-sand-400 font-mono">
+                        <div className="flex items-center gap-1.5 bg-sand-200 dark:bg-sand-850 px-2.5 py-1 rounded-md">
                           <Calendar className="w-3 h-3" />
                           <span>{exp.period}</span>
                         </div>
-                        <div className="flex items-center gap-1 text-[11px] mt-1 text-[#B9A98C]">
+                        <div className="flex items-center gap-1 text-[11px] mt-1 text-sand-600">
                           <MapPin className="w-3 h-3" />
                           <span>{exp.location}</span>
                         </div>
@@ -81,21 +81,21 @@ export const Experience: React.FC<ExperienceProps> = ({ experiences, education }
                     </div>
 
                     {/* Bullet Points */}
-                    <ul className="mt-4 space-y-2 text-xs sm:text-sm text-[#7A6B58] dark:text-[#D3C6AF]">
+                    <ul className="mt-4 space-y-2 text-xs sm:text-sm text-sand-700 dark:text-sand-400">
                       {exp.description.map((bullet, bIdx) => (
                         <li key={bIdx} className="flex items-start gap-2">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-[#CC9A24] shrink-0 mt-0.5" />
+                          <CheckCircle2 className="w-3.5 h-3.5 text-gold-500 shrink-0 mt-0.5" />
                           <span className="leading-relaxed">{bullet}</span>
                         </li>
                       ))}
                     </ul>
 
                     {/* Tech Badges */}
-                    <div className="mt-5 pt-4 border-t border-[#EFE6D5] dark:border-[#4A3C31] flex flex-wrap gap-1.5">
+                    <div className="mt-5 pt-4 border-t border-sand-200 dark:border-sand-850 flex flex-wrap gap-1.5">
                       {exp.technologies.map((tech, tIdx) => (
                         <span
                           key={tIdx}
-                          className="px-2 py-0.5 text-xs font-mono rounded-md bg-[#EFE6D5] dark:bg-[#4A3C31] text-[#7A6B58] dark:text-[#B9A98C]"
+                          className="px-2 py-0.5 text-xs font-mono rounded-md bg-sand-200 dark:bg-sand-850 text-sand-700 dark:text-sand-400"
                         >
                           {tech}
                         </span>
@@ -110,10 +110,10 @@ export const Experience: React.FC<ExperienceProps> = ({ experiences, education }
           {/* Education & Certifications Column */}
           <div className="lg:col-span-5 space-y-6">
             <div className="flex items-center gap-2.5 mb-6">
-              <div className="p-2 rounded-lg bg-[#F6E9C4] dark:bg-[#3D2F12]/50 text-[#B9861F] dark:text-[#D9A62E]">
+              <div className="p-2 rounded-lg bg-gold-50 dark:bg-gold-950/50 text-gold-600 dark:text-gold-400">
                 <GraduationCap className="w-5 h-5" />
               </div>
-              <h3 className="text-xl font-bold text-[#3A2F26] dark:text-white">
+              <h3 className="text-xl font-bold text-sand-900 dark:text-white">
                 Education & Credentials
               </h3>
             </div>
@@ -122,23 +122,23 @@ export const Experience: React.FC<ExperienceProps> = ({ experiences, education }
               {education.map((edu) => (
                 <div
                   key={edu.id}
-                  className="rounded-2xl bg-white dark:bg-[#3A2F26] p-5 sm:p-6 border border-[#E4DBCB] dark:border-[#4A3C31] shadow-xs hover:border-[#D3C6AF] dark:hover:border-[#5C4B3A] transition-colors"
+                  className="rounded-2xl bg-white dark:bg-sand-900 p-5 sm:p-6 border border-sand-300 dark:border-sand-850 shadow-xs hover:border-sand-400 dark:hover:border-sand-800 transition-colors"
                 >
                   <div className="flex items-start justify-between gap-2 mb-2">
                     <div>
-                      <h4 className="text-base font-bold text-[#3A2F26] dark:text-white">
+                      <h4 className="text-base font-bold text-sand-900 dark:text-white">
                         {edu.degree}
                       </h4>
-                      <p className="text-xs sm:text-sm font-semibold text-[#B9861F] dark:text-[#D9A62E]">
+                      <p className="text-xs sm:text-sm font-semibold text-gold-600 dark:text-gold-400">
                         {edu.institution}
                       </p>
                     </div>
-                    <span className="text-xs font-mono text-[#9C8A6E] dark:text-[#B9A98C] bg-[#EFE6D5] dark:bg-[#4A3C31] px-2 py-1 rounded-md shrink-0">
+                    <span className="text-xs font-mono text-sand-600 dark:text-sand-400 bg-sand-200 dark:bg-sand-850 px-2 py-1 rounded-md shrink-0">
                       {edu.period}
                     </span>
                   </div>
 
-                  <p className="text-xs sm:text-sm text-[#7A6B58] dark:text-[#D3C6AF] mt-2 leading-relaxed">
+                  <p className="text-xs sm:text-sm text-sand-700 dark:text-sand-400 mt-2 leading-relaxed">
                     {edu.details}
                   </p>
 
@@ -152,17 +152,17 @@ export const Experience: React.FC<ExperienceProps> = ({ experiences, education }
               ))}
 
               {/* Verified Professional Competency Card */}
-              <div className="rounded-2xl bg-gradient-to-br from-[#F6E9C4] to-[#F0DDA0]/50 dark:from-[#3D2F12]/30 dark:to-[#3A2F26] p-5 sm:p-6 border border-[#E8C765]/80 dark:border-[#8A6015]/50">
+              <div className="rounded-2xl bg-gradient-to-br from-gold-50 to-gold-100/50 dark:from-gold-950/30 dark:to-sand-900 p-5 sm:p-6 border border-gold-200/80 dark:border-gold-800/50">
                 <div className="flex items-start gap-3">
-                  <div className="p-2 rounded-xl bg-[#B9861F] text-white shrink-0">
+                  <div className="p-2 rounded-xl bg-gold-600 text-white shrink-0">
                     <FileCheck className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="text-sm font-bold text-[#3A2F26] dark:text-white">
+                    <h4 className="text-sm font-bold text-sand-900 dark:text-white">
                       Current Direction
                     </h4>
-                    <p className="text-xs text-[#7A6B58] dark:text-[#D3C6AF] mt-1 leading-relaxed">
-                      Building deeper backend fundamentals while turning local product ideas into usable web platforms.
+                    <p className="text-xs text-sand-700 dark:text-sand-400 mt-1 leading-relaxed">
+                      Backend engineering at Markelo, co-leading the GDG on campus at FUTA, and growing Off-Campus Hub — one shipped feature at a time.
                     </p>
                   </div>
                 </div>
