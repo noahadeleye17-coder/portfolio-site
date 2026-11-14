@@ -129,7 +129,7 @@ export const portfolioData: ProfileData = {
       metrics: 'Turns real commit history into a shareable developer profile',
       githubUrl: 'https://github.com/noahadeleye17-coder/Commitment-issues',
       liveUrl: 'https://commitment-issues-alpha.vercel.app',
-      featured: true,
+      featured: false,
       highlights: [
         "Built GitHub OAuth flow to pull a user's real commit history",
         'Generated dynamic Open Graph share images per result using next/og',
@@ -152,7 +152,7 @@ export const portfolioData: ProfileData = {
       metrics: '74.86% classification accuracy',
       githubUrl: '',
       liveUrl: '',
-      featured: false,
+      featured: true,
       highlights: [
         'Fine-tuned mT5-small with LoRA on four Nigerian languages under a sub-1B-parameter, single-GPU constraint',
         'Diagnosed a multi-task collapse and resolved it by splitting into dedicated classification and generation models',
