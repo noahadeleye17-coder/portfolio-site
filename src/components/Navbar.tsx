@@ -3,7 +3,7 @@ import React from 'react';
 export const Navbar: React.FC = () => (
   <nav className="site-nav" aria-label="Main">
     <a className="logo" href="#top">
-      <span className="mark">&gt;_</span> noah
+      <span className="mark">&gt;_</span> NOAH ADELEYE
     </a>
     <div className="links">
       <a href="#work">work</a>

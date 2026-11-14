@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Webhook, Brain, KeyRound, LucideIcon } from 'lucide-react';
 
 type ToolCategory = 'frontend' | 'backend' | 'ai' | 'ship';
 
@@ -8,32 +9,36 @@ interface Tool {
   note: string;
   /** Sticker color key; undefined = plain card */
   c?: 'y' | 'm' | 'p' | 'b' | 'c';
+  /** Simple Icons slug for the real brand mark */
+  slug?: string;
+  /** Lucide fallback for tools without a brand icon */
+  Icon?: LucideIcon;
 }
 
 const TOOLS: Tool[] = [
-  { name: 'JavaScript', cat: 'frontend', c: 'y', note: 'everything starts here' },
-  { name: 'TypeScript', cat: 'frontend', note: 'Commitment Issues' },
-  { name: 'React', cat: 'frontend', c: 'm', note: 'this very site' },
-  { name: 'Next.js', cat: 'frontend', note: 'Commitment Issues' },
-  { name: 'HTML & CSS', cat: 'frontend', note: 'Off-Campus Hub' },
-  { name: 'Tailwind CSS', cat: 'frontend', c: 'p', note: 'this very site' },
-  { name: 'Leaflet', cat: 'frontend', note: 'Off-Campus Hub maps' },
-  { name: 'Node.js', cat: 'backend', c: 'b', note: 'Off-Campus Hub api' },
-  { name: 'Express', cat: 'backend', note: 'Off-Campus Hub api' },
-  { name: 'MongoDB', cat: 'backend', c: 'y', note: 'Off-Campus Hub data' },
-  { name: 'Mongoose', cat: 'backend', note: 'schemas that behave' },
-  { name: 'REST APIs', cat: 'backend', c: 'm', note: 'Markelo, daily' },
-  { name: 'JWT & OAuth', cat: 'backend', note: 'Off-Campus Hub auth' },
-  { name: 'Cloudinary', cat: 'backend', note: 'Off-Campus Hub media' },
-  { name: 'Python', cat: 'ai', c: 'c', note: 'the news classifier' },
-  { name: 'mT5 + LoRA', cat: 'ai', note: '74.86% accuracy' },
-  { name: 'Gemini API', cat: 'ai', c: 'b', note: 'Off-Campus Hub admin tools' },
-  { name: 'Kaggle GPUs', cat: 'ai', note: 'where the models trained' },
-  { name: 'Git & GitHub', cat: 'ship', c: 'p', note: 'every single day' },
-  { name: 'Render', cat: 'ship', note: 'Off-Campus Hub lives here' },
-  { name: 'Vercel', cat: 'ship', note: 'Commitment Issues lives here' },
-  { name: 'Capacitor', cat: 'ship', c: 'm', note: 'Off-Campus Hub → Play Store' },
-  { name: 'Sharp', cat: 'ship', note: 'image pipeline' },
+  { name: 'JavaScript', cat: 'frontend', c: 'y', note: 'everything starts here', slug: 'javascript' },
+  { name: 'TypeScript', cat: 'frontend', note: 'Commitment Issues', slug: 'typescript' },
+  { name: 'React', cat: 'frontend', c: 'm', note: 'this very site', slug: 'react' },
+  { name: 'Next.js', cat: 'frontend', note: 'Commitment Issues', slug: 'nextdotjs' },
+  { name: 'HTML & CSS', cat: 'frontend', note: 'Off-Campus Hub', slug: 'html5' },
+  { name: 'Tailwind CSS', cat: 'frontend', c: 'p', note: 'this very site', slug: 'tailwindcss' },
+  { name: 'Leaflet', cat: 'frontend', note: 'Off-Campus Hub maps', slug: 'leaflet' },
+  { name: 'Node.js', cat: 'backend', c: 'b', note: 'Off-Campus Hub api', slug: 'nodedotjs' },
+  { name: 'Express', cat: 'backend', note: 'Off-Campus Hub api', slug: 'express' },
+  { name: 'MongoDB', cat: 'backend', c: 'y', note: 'Off-Campus Hub data', slug: 'mongodb' },
+  { name: 'Mongoose', cat: 'backend', note: 'schemas that behave', slug: 'mongoose' },
+  { name: 'REST APIs', cat: 'backend', c: 'm', note: 'Markelo, daily', Icon: Webhook },
+  { name: 'JWT & OAuth', cat: 'backend', note: 'Off-Campus Hub auth', Icon: KeyRound },
+  { name: 'Cloudinary', cat: 'backend', note: 'Off-Campus Hub media', slug: 'cloudinary' },
+  { name: 'Python', cat: 'ai', c: 'c', note: 'the news classifier', slug: 'python' },
+  { name: 'mT5 + LoRA', cat: 'ai', note: '74.86% accuracy', Icon: Brain },
+  { name: 'Gemini API', cat: 'ai', c: 'b', note: 'Off-Campus Hub admin tools', slug: 'googlegemini' },
+  { name: 'Kaggle GPUs', cat: 'ai', note: 'where the models trained', slug: 'kaggle' },
+  { name: 'Git & GitHub', cat: 'ship', c: 'p', note: 'every single day', slug: 'github' },
+  { name: 'Render', cat: 'ship', note: 'Off-Campus Hub lives here', slug: 'render' },
+  { name: 'Vercel', cat: 'ship', note: 'Commitment Issues lives here', slug: 'vercel' },
+  { name: 'Capacitor', cat: 'ship', c: 'm', note: 'Off-Campus Hub → Play Store', slug: 'capacitor' },
+  { name: 'Sharp', cat: 'ship', note: 'image pipeline', slug: 'sharp' },
 ];
 
 const TABS: { cat: ToolCategory | 'all'; label: string }[] = [
@@ -43,6 +48,30 @@ const TABS: { cat: ToolCategory | 'all'; label: string }[] = [
   { cat: 'ai', label: 'ai & ml' },
   { cat: 'ship', label: 'shipping' },
 ];
+
+/** Brand marks come from Simple Icons, tinted to the site's ink color. */
+const ToolIcon: React.FC<{ tool: Tool }> = ({ tool }) => {
+  if (tool.slug) {
+    return (
+      <img
+        className="tool-ic"
+        src={`https://cdn.simpleicons.org/${tool.slug}/1A1410`}
+        alt=""
+        width={17}
+        height={17}
+        loading="lazy"
+        onError={(e) => {
+          e.currentTarget.style.display = 'none';
+        }}
+      />
+    );
+  }
+  if (tool.Icon) {
+    const Icon = tool.Icon;
+    return <Icon className="ic" aria-hidden="true" />;
+  }
+  return null;
+};
 
 export const Toolbox: React.FC = () => {
   const [activeCat, setActiveCat] = useState<ToolCategory | 'all'>('all');
@@ -89,6 +118,7 @@ export const Toolbox: React.FC = () => {
             data-note={tool.note}
             onClick={poke}
           >
+            <ToolIcon tool={tool} />
             {tool.name}
           </button>
         ))}

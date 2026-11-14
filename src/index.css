@@ -197,8 +197,9 @@ a.badge:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--sh
   align-items: center;
   gap: 11px;
   font-weight: 800;
-  font-size: 23px;
-  letter-spacing: -0.02em;
+  font-size: clamp(16px, 2.6vw, 20px);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
   text-decoration: none;
   color: var(--ink);
 }
@@ -434,6 +435,9 @@ a.badge:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--sh
 .toolgrid { display: flex; flex-wrap: wrap; gap: 14px 12px; padding-bottom: 34px; }
 .tool {
   position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font: 600 14.5px/1 "Bricolage Grotesque", sans-serif;
   color: var(--ink);
   background: var(--card);
@@ -466,6 +470,7 @@ a.badge:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--sh
   40% { scale: 1.18; rotate: 4deg; }
   100% { scale: 1; rotate: 0deg; }
 }
+.tool .tool-ic { width: 17px; height: 17px; display: block; }
 .tool[data-c="y"] { background: var(--yellow); }
 .tool[data-c="m"] { background: var(--mint); }
 .tool[data-c="p"] { background: var(--pink); }
