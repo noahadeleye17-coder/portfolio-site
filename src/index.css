@@ -619,6 +619,26 @@ a.badge:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--sh
 }
 .endzone .legal .hand { font-size: 19px; }
 
+/* ---------- sticker-dot cursor follower ---------- */
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 14px;
+  height: 14px;
+  border-radius: 14px;
+  background: rgba(255, 210, 63, 0.3);
+  border: 2px solid var(--line);
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0;
+  transition: opacity 200ms ease;
+  will-change: transform, width, height;
+}
+@media (pointer: coarse), print {
+  .cursor-dot { display: none; }
+}
+
 /* ---------- motion & scrollbars ---------- */
 @media (prefers-reduced-motion: reduce) {
   *,

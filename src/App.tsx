@@ -6,6 +6,7 @@ import { Toolbox } from './components/Toolbox';
 import { Experience } from './components/Experience';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
+import { CursorDot } from './components/CursorDot';
 import { ResumeModal } from './components/ResumeModal';
 import { portfolioData } from './data/initialPortfolio';
 
@@ -27,6 +28,7 @@ export default function App() {
         <Footer />
       </div>
 
+      <CursorDot />
       <ResumeModal isOpen={isResumeOpen} onClose={() => setIsResumeOpen(false)} profile={profile} />
     </div>
   );
