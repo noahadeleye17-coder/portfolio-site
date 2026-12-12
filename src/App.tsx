@@ -131,7 +131,7 @@ export default function App() {
               </a>
               <a
                 className="btn white"
-                href="/Noah-Adeleye-CV.pdf"
+                href="/Noah-Adeleye-CV.pdf?v=8a6bdc27"
                 download="Noah-Adeleye-CV.pdf"
               >
                 Download CV{" "}
