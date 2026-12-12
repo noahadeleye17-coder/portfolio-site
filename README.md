@@ -45,10 +45,10 @@ I care about the complete product, not just the first screen: thoughtful UX, rel
       <sub>Node.js · Express · MongoDB · JWT · Google OAuth · Cloudinary · Leaflet</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 Commitment Issues</h3>
-      <p>A playful app that turns Git commit history into a shareable developer personality readout.</p>
-      <p><a href="https://commitment-issues-alpha.vercel.app">Try it</a> · <a href="https://github.com/noahadeleye17-coder/Commitment-issues">Source code</a></p>
-      <sub>Next.js · TypeScript · GitHub OAuth · Vercel · Dynamic OG images</sub>
+      <h3>Ghost Data</h3>
+      <p>A privacy tool that helps people map email senders and follow up on data deletion requests.</p>
+      <p><a href="https://ghost-data.vercel.app">Try it</a> · <a href="https://github.com/noahadeleye17-coder/ghost-data">Source code</a></p>
+      <sub>Next.js · TypeScript · Auth.js</sub>
     </td>
   </tr>
   <tr>
